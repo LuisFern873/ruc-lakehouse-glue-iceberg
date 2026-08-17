@@ -1,0 +1,315 @@
+{
+  "version": "38.0.1",
+  "artifacts": {
+    "LakehouseStack.assets": {
+      "type": "cdk:asset-manifest",
+      "properties": {
+        "file": "LakehouseStack.assets.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+      }
+    },
+    "LakehouseStack": {
+      "type": "aws:cloudformation:stack",
+      "environment": "aws://unknown-account/unknown-region",
+      "properties": {
+        "templateFile": "LakehouseStack.template.json",
+        "terminationProtection": false,
+        "validateOnSynth": false,
+        "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-deploy-role-${AWS::AccountId}-${AWS::Region}",
+        "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-cfn-exec-role-${AWS::AccountId}-${AWS::Region}",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/f23d3bf19458451a1ac99a6513365d8f8a59bd69dde24658796d17df48f843cb.json",
+        "requiresBootstrapStackVersion": 6,
+        "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
+        "additionalDependencies": [
+          "LakehouseStack.assets"
+        ],
+        "lookupRole": {
+          "arn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-lookup-role-${AWS::AccountId}-${AWS::Region}",
+          "requiresBootstrapStackVersion": 8,
+          "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version"
+        }
+      },
+      "dependencies": [
+        "LakehouseStack.assets"
+      ],
+      "metadata": {
+        "/LakehouseStack/LakehouseBucket/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "LakehouseBucketC6166351"
+          }
+        ],
+        "/LakehouseStack/LakehouseBucket/Policy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "LakehouseBucketPolicy3D5284E7"
+          }
+        ],
+        "/LakehouseStack/LakehouseBucket/AutoDeleteObjectsCustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "LakehouseBucketAutoDeleteObjectsCustomResource399E78DE"
+          }
+        ],
+        "/LakehouseStack/LatestNodeRuntimeMap": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "LatestNodeRuntimeMap"
+          }
+        ],
+        "/LakehouseStack/Custom::S3AutoDeleteObjectsCustomResourceProvider": [
+          {
+            "type": "aws:cdk:is-custom-resource-handler-customResourceProvider",
+            "data": true
+          }
+        ],
+        "/LakehouseStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Role": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092"
+          }
+        ],
+        "/LakehouseStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F"
+          }
+        ],
+        "/LakehouseStack/Markerraw/AwsCliLayer/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkerrawAwsCliLayer7B3C39AE"
+          }
+        ],
+        "/LakehouseStack/Markerraw/CustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkerrawCustomResourceCA32F98B"
+          }
+        ],
+        "/LakehouseStack/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C": [
+          {
+            "type": "aws:cdk:is-custom-resource-handler-singleton",
+            "data": true
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+            "data": 2
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-singleton",
+            "data": true
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+            "data": 2
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-singleton",
+            "data": true
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+            "data": 2
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-singleton",
+            "data": true
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+            "data": 2
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-singleton",
+            "data": true
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+            "data": 2
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-singleton",
+            "data": true
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+            "data": 2
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-singleton",
+            "data": true
+          },
+          {
+            "type": "aws:cdk:is-custom-resource-handler-runtime-family",
+            "data": 2
+          }
+        ],
+        "/LakehouseStack/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C/ServiceRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756CServiceRole89A01265"
+          }
+        ],
+        "/LakehouseStack/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C/ServiceRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756CServiceRoleDefaultPolicy88902FDF"
+          }
+        ],
+        "/LakehouseStack/Custom::CDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C81C01536"
+          }
+        ],
+        "/LakehouseStack/Markerbronze/AwsCliLayer/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkerbronzeAwsCliLayer0459F41B"
+          }
+        ],
+        "/LakehouseStack/Markerbronze/CustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkerbronzeCustomResource883F32E5"
+          }
+        ],
+        "/LakehouseStack/Markersilver/AwsCliLayer/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkersilverAwsCliLayerD77987AF"
+          }
+        ],
+        "/LakehouseStack/Markersilver/CustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkersilverCustomResource4E90586B"
+          }
+        ],
+        "/LakehouseStack/Markerscripts/AwsCliLayer/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkerscriptsAwsCliLayer3ADCDBD9"
+          }
+        ],
+        "/LakehouseStack/Markerscripts/CustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkerscriptsCustomResourceF638AF0F"
+          }
+        ],
+        "/LakehouseStack/Markerathenaresults/AwsCliLayer/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkerathenaresultsAwsCliLayer59C2C1DA"
+          }
+        ],
+        "/LakehouseStack/Markerathenaresults/CustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkerathenaresultsCustomResource57930CA7"
+          }
+        ],
+        "/LakehouseStack/Markersparklogs/AwsCliLayer/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkersparklogsAwsCliLayer5EE482B3"
+          }
+        ],
+        "/LakehouseStack/Markersparklogs/CustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MarkersparklogsCustomResource83E644E2"
+          }
+        ],
+        "/LakehouseStack/BronzeDB": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BronzeDB"
+          }
+        ],
+        "/LakehouseStack/SilverDB": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SilverDB"
+          }
+        ],
+        "/LakehouseStack/GlueJobRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GlueJobRoleF1B69418"
+          }
+        ],
+        "/LakehouseStack/GlueJobRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GlueJobRoleDefaultPolicy94EFA0CF"
+          }
+        ],
+        "/LakehouseStack/GlueScripts/AwsCliLayer/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GlueScriptsAwsCliLayer4B3298BB"
+          }
+        ],
+        "/LakehouseStack/GlueScripts/CustomResource/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GlueScriptsCustomResource547EDC66"
+          }
+        ],
+        "/LakehouseStack/BronzeJob": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BronzeJob"
+          }
+        ],
+        "/LakehouseStack/SilverJob": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SilverJob"
+          }
+        ],
+        "/LakehouseStack/AthenaWorkgroup": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "AthenaWorkgroup"
+          }
+        ],
+        "/LakehouseStack/CDKMetadata/Default": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadata"
+          }
+        ],
+        "/LakehouseStack/CDKMetadata/Condition": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CDKMetadataAvailable"
+          }
+        ],
+        "/LakehouseStack/BootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BootstrapVersion"
+          }
+        ],
+        "/LakehouseStack/CheckBootstrapVersion": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "CheckBootstrapVersion"
+          }
+        ]
+      },
+      "displayName": "LakehouseStack"
+    },
+    "Tree": {
+      "type": "cdk:tree",
+      "properties": {
+        "file": "tree.json"
+      }
+    }
+  }
+}
